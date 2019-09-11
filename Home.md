@@ -6,3 +6,5 @@
 github: https://github.com/ponyatov/pFORTH
 
 manual: https://github.com/ponyatov/pFORTH/wiki
+
+support group: https://groups.google.com/forum/#!forum/minskymetal
