@@ -1,0 +1,3 @@
+## About
+
+``mlFORTH`` is a maximally reduced (free) implementation of the ``metaL`` language, especially targets for on-device programming for Android-powered devices. It uses [[Marvin Minsky]]'s [[extended frame model]] as a system core but does not provide any metaprogramming capabilities of the full-sized metaL system. All meta-features available in the ``mlFORTH`` are inherent to the core [[homoiconic]] [[executable data model]] and are a side effect.
