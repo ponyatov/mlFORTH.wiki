@@ -1,6 +1,6 @@
 # Go Mobile
 
-`metaL`-based languages are [[no-syntax language]]s: it uses only more or less simple lexer, but there are no predefined syntax structures that must be entered by a user on a very small phone screen. Every language element implements control or compiling structures has its own responsibility on required work and no of this work interlinked with the parser.
+`metaL`-based `mlFORTH` is [[no-syntax language]]: it uses only more or less simple lexer, but there are no predefined syntax structures that must be entered and *edited* by a user *on a very small phone screen*. Every language element which implements execution flow control or compiling has its own responsibility on required work and no of this work interlinked with the parser.
 
 Due to language syntax simplicity, it is very easy and fast to make a usable command shell system: you need a very compact parser, and a tiny set of words (functions) provides interpreter and command definition capabilities. To make the bootstrap version of a metaprogramming system we don't need more than that simple command shell: what we need only is an initialization from ASCII text files, and little command language provided to a user.
 
