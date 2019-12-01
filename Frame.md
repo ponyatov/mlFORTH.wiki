@@ -32,3 +32,14 @@ The pair of `<type:value>` or `<T:V>` in short is the simplest text form to iden
 * any group of linked objects forms *directed frame hypergraph* as a **generic knowledge representation**
 * there is no direct memory addressing: addresses are a string [[Symbol]]s (names) in the [[VM]] virtual machine instance
 * Forth-like stack and vocabulary resides in a global [[VM]]
+
+### [[Frame]]-inherited classes:
+  * [[Primitive]]
+    * [[Symbol]]
+    * [[String]]
+    * [[Number]]
+      * [[Integer]]
+        * [[Hex]]
+        * [[Bin]]
+
+![](Frame.png)
