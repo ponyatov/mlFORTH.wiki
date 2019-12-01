@@ -1,5 +1,7 @@
 # Go Mobile
 
+Why mobile computing such as Android runs on your phone is so important? Because your phone is always with you. You can have a few PCs at home and work, maybe a notebook in backpack, but your phone is always in a pocket and accessible in a second.
+
 `metaL`-based `mlFORTH` is [[no-syntax language]]: it uses only more or less simple lexer, but there are no predefined syntax structures that must be entered and *edited* by a user *on a very small phone screen*. Every language element which implements execution flow control or compiling has its own responsibility on required work and no of this work interlinked with the parser.
 
 Due to `metaL` language syntax simplicity, it is very easy and fast to make a usable **command shell system**: you need a very compact parser, and a tiny set of words (functions) which provides an interpreter and new command (word) definition capabilities. To make the bootstrap version of a metaprogramming system we don't need more than that simple command shell: what we need only is an initialization from ASCII text files, and little command language provided to a user.
