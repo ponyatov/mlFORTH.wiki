@@ -1,5 +1,8 @@
 # **extended `Frame` model**
 
+[[Marvin Minsky]]'s frame model was selected from a longtime analysis of available approaches to knowledge representation and reasoning both for science and engineering knowledge (as a target domain), including software design (via automated code synthesis).
+This object model lets to *mix the use* of **string-keyed slots** and an **ordered container** *in a single data entity*, providing the best variant for representing data structures widely used in computer language translation and compiler design.
+
 All data classes in the `mlFORTH`/`metaL` system are inherited from the base uniform [[Frame]] class, implements **uniform interface** for generic data/knowledge representation:
 
 ```py
