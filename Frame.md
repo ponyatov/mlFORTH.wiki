@@ -22,3 +22,10 @@ The pair of `<type:value>` or `<T:V>` in short is the simplest text form to iden
 * **slot** holds other objects indexed by names
 * **nest** required for any ordered storage
 
+### Generic Data & Knowledge Representation
+
+* all data elements in the `metaL` language core are objects inherited from this *extended Frame model*
+* all objects are composite including [[Primitive]] ones are made such to follow **uniform data interface**
+* any group of linked objects forms *directed frame hypergraph* as a **generic knowledge representation**
+* there is no direct memory addressing: addresses are a string [[Symbol]]s (names) in the [[VM]] virtual machine instance
+* Forth-like stack and vocabulary resides in a global [[VM]]
