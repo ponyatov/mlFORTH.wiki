@@ -11,3 +11,5 @@ The `mlFORTH` does not follow any `Forth` standards and uses its own "[[no-synta
 * stack and vocabulary resides in a global [[VM]]
 * all objects are composite including [[Primitive]] ones are made such to follow *uniform data interface*
 * any group of linked objects forms *directed frame hypergraph* as a *generic knowledge representation*
+
+next: [[no-syntax language]]
