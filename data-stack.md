@@ -10,3 +10,6 @@ When you'll run this command,
 * the `metaL` interpreter take the first **word** `this`, 
 * do *lookup* in system **vocabulary**, and 
 * stops with error -- the system does now know what `this` means
+
+When the system starts, you will see something like this:
+![](startup.png)
