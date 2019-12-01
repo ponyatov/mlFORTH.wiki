@@ -7,7 +7,7 @@ As it was described before in the [[no-syntax language]] section, `metaL` progra
 > this command is program too -- just a sequence of any words
 ```
 When you'll run this command, 
-* the `metaL` interpreter take the first **word** `this`, 
+* the `metaL` interpreter takes the first **word** `this`, 
 * do *lookup* in system **vocabulary**, and 
 * stops with error -- the system does now know what `this` means
 
@@ -25,3 +25,16 @@ The displayed state of any object we'll call **dump**, so when the system starts
 
 ![](metaL.png)
 
+You can find details on why this system dump looks like this in [[VM]] and [[Frame]] pages. In short, the dump of any object contains these sections:
+
+```
+<T:V> @header
+    <slot{} part>
+    0: <optional nest[] part>
+```
+* `<T:` shows what **type** the object has (lowercased class name)
+* `:V>` **name** of object, can be number or string value for [[Primitive]]s
+* `slot{}` is a string-keyed associative array, which binds slot names to other objects (references)
+  * each **slot** is dumped with **slot key** (slot's own name, not `:V>` value of the referenced object)
+    * followed by the dump of the referenced object (recursion)
+  * in terms of the [[Forth]] language `slot{}` is an object **vocabulary**, where interpreter do the **lookup** and runs **word definition** by its name used in your command/program
