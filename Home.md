@@ -11,6 +11,8 @@ manual: https://github.com/ponyatov/mlFORTH/wiki
 
 support group: https://groups.google.com/forum/#!topic/minskymetal/zB2e5uHsjjU
 
+Telegram channel: https://t.me/metaLprogram
+
 ## [[About]]
 
 ## [[Forth]]
