@@ -38,3 +38,5 @@ You can find details on why this system dump looks like this in [[VM]] and [[Fra
   * each **slot** is dumped with **slot key** (slot's own name, not `:V>` value of the referenced object)
     * followed by the dump of the referenced object (recursion)
   * in terms of the [[Forth]] language `slot{}` is an object **vocabulary**, where interpreter do the **lookup** and runs **word definition** by its name used in your command/program
+* `nest[]` is an ordered data collection, mixes list/vector, stack and queue behavior
+  * in terms of the [[Forth]], this is a **data stack**, which *rises from top to bottom in the dump*
