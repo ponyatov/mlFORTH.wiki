@@ -5,7 +5,7 @@
 * https://www.forth.com/starting-forth/
 * https://en.wikipedia.org/wiki/Forth_(programming_language)
 
-The `mlFORTH` does not follow any `Forth` standards and uses its own "syntax" and computation model taken from the `metaL`:
+The `mlFORTH` does not follow any `Forth` standards and uses its own "[[no-syntax language]]" and computation model taken from the `metaL`:
 * all elements are objects inherited from the **extended [[Frame]] model**
 * there is no direct memory addressing: addresses are a string [[Symbol]]s (names) in the [[VM]] virtual machine instance
 * stack and vocabulary resides in a global [[VM]]
