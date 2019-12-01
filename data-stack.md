@@ -6,3 +6,7 @@ As it was described before in the [[no-syntax language]] section, `metaL` progra
 ```
 > this command is program too -- just a sequence of any words
 ```
+When you'll run this command, 
+* the `metaL` interpreter take the first **word** `this`, 
+* do *lookup* in system **vocabulary**, and 
+* stops with error -- the system does now know what `this` means
