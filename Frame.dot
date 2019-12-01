@@ -1,0 +1,38 @@
+digraph {
+    rankdir=LR;
+    Frame [style=filled,color="#AAFFAA"];
+
+    Frame -> Primitive -> Symbol;
+    Primitive -> String;
+    Primitive -> Number -> Integer -> Hex ;
+    Integer -> Bin ;
+
+    Frame -> Container -> Stack;
+    Container -> Dict;
+    Container -> Vector -> Block ;
+    Container -> Queue;
+
+    Frame -> Active -> Block;
+    Active -> VM;
+    Active -> Cmd;
+    Active -> Control -> Loop;
+    Control -> Switch;
+
+    Frame -> Meta -> Module -> Plugin;
+    Module -> Lib;
+    Meta -> Class;
+    Meta -> Fn -> Method;
+
+    Frame -> IO -> File;
+    IO -> Dir;
+    IO -> Net;
+
+    Net -> Web;
+    Net -> IP;
+    Net -> Port;
+
+    Frame -> Doc;
+    Doc -> Font; Doc -> Size; Number -> Size;
+    Doc -> Color;
+
+} 
