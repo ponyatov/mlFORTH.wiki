@@ -1,0 +1,8 @@
+digraph {
+    rankdir=LR;
+    Primitive [style=filled,color="#AAFFAA"];
+    Frame -> Primitive -> Symbol;
+    Primitive -> String;
+    Primitive -> Number -> Integer -> Hex ;
+    Integer -> Bin ;
+} 
