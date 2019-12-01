@@ -17,4 +17,7 @@ Telegram channel: https://t.me/metaLprogram
 
 ## [[Forth]]
 
+* uniform data & knowledge representation
+  * [[Frame]]
+
 ## [[Android]]
