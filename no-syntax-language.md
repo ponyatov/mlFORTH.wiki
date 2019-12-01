@@ -11,7 +11,7 @@
   * most literals such as strings and numbers will be executed by pushing itself into the interpreter **data stack** (see next) as is without any modifications
   * the execution of a parsed [[Symbol]] will be a bit complex -- the interpreter will do the *lookup* in **vocabulary** and then *execute found object*
   * the `metaL` system starts with some set of words in the vocabulary, some of them were defined in machine code, Java, Python, etc
-* in `metaL` there is no-syntax or predefined words in the vocabulary
+* in `metaL` there is no-syntax:
   * *there are no* loops, switches, function definitions or other such *syntax constructs* with curly parens, begin/end, etc
   * *there are no predefined words*, they can be freely selected by the system vendor -- it is only the question of user experience and need of program/command portability between multiple system versions to have some set of "standard" words in a vocabulary
 
