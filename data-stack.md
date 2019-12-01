@@ -20,3 +20,8 @@ The screen is divided into two areas:
 2. CLI: command-line form at the bottom of the screen
 
 (*) CLI means \[C\]ommand \[L\]ine \[I\]nterface, commands which we run in CLI will be prefixed with a `>` sign
+
+The displayed state of any object we'll call **dump**, so when the system starts, the dump of the system itself will be shown. You can scroll this VM dump by sliding it up and down on your touch screen:
+
+![](metaL.png)
+
