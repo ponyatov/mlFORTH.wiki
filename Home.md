@@ -23,5 +23,6 @@ Telegram channel: https://t.me/metaLprogram
 * uniform data & knowledge representation
   * [[Frame]]
 * [[no-syntax language]]
+  * [[data stack]]
 
 ## [[Android]]
