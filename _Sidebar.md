@@ -1,6 +1,6 @@
 # Tutorial
 
 * [[data stack]]
-  * [[command execution]]
-  * [[no-syntax language]]
-  * [[Frame]]
+* [[command execution]]
+* [[no-syntax language]]
+* [[Frame]]
