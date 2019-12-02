@@ -1,1 +1,10 @@
 # vocabulary
+
+* [[NOP]]
+* [[?]]
+
+* stack operations
+  * [[]]
+  * [[]]
+  * [[]]
+  * [[]]
