@@ -11,12 +11,18 @@
   * [[.]] `( ... -- )` clean stack
 
 * math
-  * [[ADD]]
-  * [[SUB]]
-  * [[MUL]]
-  * [[DIV]]
-  * [[POW]]
+  * [[ADD]] `( a b -- a+b )`
+    * [[+|ADD]]
+  * [[SUB]] `( a b -- a+b )`
+    * [[-|SUB]]
+  * [[MUL]] `( a b -- a+b )`
+    * [[*|MUL]]
+  * [[DIV]] `( a b -- a+b )`
+    * [[/|DIV]]
+  * [[POW]] `( a b -- a+b )`
+    * [[^|POW]]
   * [[MOD]]
+    * [[%|MOD]]
   * [[NEG]]
 
 * number conversion
