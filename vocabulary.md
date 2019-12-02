@@ -33,10 +33,10 @@
   * [[BIN]] `( int:n -- bin:n )` to [[Bin]]nary string
 
 * custom parsing & interpreter
-  * [[WORD]]
-  * [[INTERP]]
+  * [[WORD]] `( -- token )` parse next token
+  * [[INTERP]] `( str:cmd -- ... )` run text command in interpreter
 
 * PPS: Personal Planning System
-  * [[TASK]]
-  * [[PLAN]]
-  * [[SHED]]
+  * [[TASK]] `( sym:name -- task:name )` create named [[Task]]
+  * [[PLAN]] `( sym:name -- plan:name )` create named [[Plan]]
+  * [[SHED]] `( sym:name -- shed:name )` create named [[Sheduler]]
