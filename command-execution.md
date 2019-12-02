@@ -12,3 +12,5 @@ As you can see, the system starts with the stack initialized by a set of sample 
 * `<Hello:World>` specially-formed [[Frame]] object (with hacked `type` field)
 * `<int:-1>` [[Integer]] number with `type=int` and numeric value `val=-1`
   * screen sizes on cheap mobile phones can be very small, and you'll use `mlFORTH` [[mostly with one hand|go mobile]] in the vertical orientation, so we should use shorter class names to fit dumps on the screen
+* `<num:2.3>` floating-point [[Number]] with `type=num` and value `val=2.3f`
+* `<num:-400000.0>` [[Number]] defined as `val=-4e+5` (exponential form)
