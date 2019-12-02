@@ -13,24 +13,24 @@
 * math
   * [[ADD]] `( a b -- a+b )`
     * [[+|ADD]]
-  * [[SUB]] `( a b -- a+b )`
+  * [[SUB]] `( a b -- a-b )`
     * [[-|SUB]]
-  * [[MUL]] `( a b -- a+b )`
+  * [[MUL]] `( a b -- a*b )`
     * [[*|MUL]]
-  * [[DIV]] `( a b -- a+b )`
+  * [[DIV]] `( a b -- a/b )`
     * [[/|DIV]]
-  * [[POW]] `( a b -- a+b )`
+  * [[POW]] `( a b -- a^b )`
     * [[^|POW]]
-  * [[MOD]]
+  * [[MOD]] `( a b -- a%b )`
     * [[%|MOD]]
   * [[NEG]]
 
 * number conversion
-  * [[INT]]
-  * [[FLO]]
-  * [[DEC]]
-  * [[HEX]]
-  * [[BIN]]
+  * [[INT]] `( num:n -- int:n )` to [[Integer]]
+  * [[FLO]] `( int:n -- num:n )` to [[Number]]
+  * [[DEC]] `( hex:n -- int:n )` to decimal [[Integer]]
+  * [[HEX]] `( int:n -- hex:n )` to [[Hex]]adecimal machine number
+  * [[BIN]] `( int:n -- bin:n )` to [[Bin]]nary string
 
 * custom parsing & interpreter
   * [[WORD]]
