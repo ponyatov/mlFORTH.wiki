@@ -14,3 +14,6 @@ As you can see, the system starts with the stack initialized by a set of sample 
   * screen sizes on cheap mobile phones can be very small, and you'll use `mlFORTH` [[mostly with one hand|go mobile]] in the vertical orientation, so we should use shorter class names to fit dumps on the screen
 * `<num:2.3>` floating-point [[Number]] with `type=num` and value `val=2.3f`
 * `<num:-400000.0>` [[Number]] defined as `val=-4e+5` (exponential form)
+* `<hex:deadbeef>` [[Hex]] machine number `=0xDeadBeef`
+* `<bin:1101>` [[Bin]] binary string `=0b1101 (13dec)`
+* `<str:some\n\tstring>` [[String]] dumped with specials chars inlined (`\r\n\t`)
