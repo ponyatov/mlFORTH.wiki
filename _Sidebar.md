@@ -1,7 +1,8 @@
 # Tutorial
 
 * [[data stack]]
-* [[command execution]]
+* [[command execution]]\
+by long press on VM dump
 * [[go mobile]]
 * [[no-syntax language]]
 * [[Frame]]
