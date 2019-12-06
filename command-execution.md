@@ -17,3 +17,11 @@ As you can see, the system starts with the stack initialized by a set of sample 
 * `<hex:deadbeef>` [[Hex]] machine number `=0xDeadBeef`
 * `<bin:1101>` [[Bin]] binary string `=0b1101 (13dec)`
 * `<str:some\n\tstring>` [[String]] dumped with specials chars inlined (`\r\n\t`)
+
+### Command Editor
+
+The command editor at the bottom of the screen is a generic *multiline* text editor.
+
+Line **comments** can be prefixed with `#` and `\` chars are equal to Python and classical Forth comments.
+
+**Commands can be entered both in uppercase and lowercase** -- in `mlFORTH` it should be case-insensitive as we use in on mobile with one hand. The command search will be repeated with the second pass with all letters uppercased if it did not find the word as it was written.
