@@ -24,4 +24,4 @@ The command editor at the bottom of the screen is a generic *multiline* text edi
 
 Line **comments** can be prefixed with `#` and `\` chars are equal to Python and classical Forth comments.
 
-**Commands can be entered both in uppercase and lowercase** -- in `mlFORTH` it should be case-insensitive as we use in on mobile with one hand. The command search will be repeated with the second pass with all letters uppercased if it did not find the word as it was written.
+**Commands can be entered both in uppercase and lowercase** -- `mlFORTH` *must be case-insensitive as we use in on mobile with one hand*. The command search will be repeated with the second pass with all letters uppercased if it did not find the word as it was written.
